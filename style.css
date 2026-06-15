@@ -1,0 +1,85 @@
+body {
+    padding-top: 70px;
+       overflow-x: hidden;
+}
+.navbar {
+    background-color: #ff62f2; 
+}
+.navbar-toggler {
+    margin: 0 ;
+}
+.navbar .form-control {
+   margin: 0;
+}
+
+.slide {
+    height: 70vh;
+    width: 100%;
+    object-fit: cover;
+}
+
+
+/* tablet */
+@media (max-width: 768px) {
+    .slide {
+        height: 300px;
+    }
+}
+
+/* mobile */
+@media (max-width: 576px) {
+    .slide {
+        height: 220px;
+    }
+}
+.card-img-top {
+    height: 420px;
+    object-fit: contain;
+    width: 100%;
+    background: #fff;
+}
+
+#footer {
+    padding: 60px 20px;
+    background-color: #ffcad1;
+}
+#footer h4 {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+
+.contact {
+    background-color: #ffcad1;
+    padding: 30px 15px;
+}
+
+.contact h1 {
+    font-size: 35px;
+    text-align: center;
+}
+
+.contact input,
+.contact textarea {
+    width: 90%;
+    max-width: 600px;
+    display: block;
+    margin: 15px auto;
+    font-size: 16px;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+.contact button {
+    background-color: rgb(240,157,215);
+    border-radius: 20px;
+    border: 2px solid black;
+    font-size: 22px;
+    padding: 10px 25px;
+    display: block;
+    margin: auto;
+}
+button:hover {
+    opacity: 80%;
+    cursor: pointer;
+}
